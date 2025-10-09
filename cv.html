@@ -1,11 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
+<style>
+    body{
+        margin:0;
+        display:flex;
+        justify-content: center;
+        height:100%;
+    }
+    p{
+        font-family:'Times New Roman', Times, serif;
+    }
+    h1{
+        font-family:'Times New Roman', Times, serif;
+    }
+    .container{
+        display:flex;
+        padding-left:20px;
+        text-align:left;
+        flex-direction:column;
+        height:900px;
+        width:630px;
+    }
+    .hr{
+        border:none;
+        height:2px;
+        background-color: black;
+        width:80%;
+        height:3px;
+        margin: 50px 0 0 0;
+    }
+    
+    .subheading{
+        color:green;
+        margin:10px 0 10px 0;
+    }
+    .context{
+        display:flex;
+        flex-direction:column;
+        line-height:1;
+        font-family:'Times New Roman', Times, serif;
+    }
+    .border{
+        border: 3px solid black;
+    }
+</style>
+
 <body>
-   <div></div> 
+    <div class="container border">
+        <hr class="hr">
+        <h1>Zhu KangYu</h1>
+        <p class="subheading">Junior Fronted Deveplop</p>
+        <div class="context">
+            <div>999 Haisi road</div>
+            <div>Shang Hai</div>
+            <div>(123) 456-7890</div>
+            <div>23013310@mail.ecust.edu.cn</div>
+        </div>
+    </div>
 </body>
+
 </html>
